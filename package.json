@@ -1,0 +1,11 @@
+{
+  "name": "hane",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node kur.mjs",
+    "dev": "node sunucu.mjs"
+  },
+  "engines": { "node": ">=20.11" }
+}

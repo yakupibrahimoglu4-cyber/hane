@@ -1,0 +1,10 @@
+{
+  "buildCommand": "node kur.mjs",
+  "outputDirectory": "dist",
+  "routes": [
+    { "src": "/font/.*", "headers": { "cache-control": "public, max-age=31536000, immutable" }, "continue": true },
+    { "handle": "filesystem" },
+    { "src": "/en/.*", "status": 404, "dest": "/en/404.html" },
+    { "src": "/.*", "status": 404, "dest": "/404.html" }
+  ]
+}

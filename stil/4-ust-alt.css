@@ -18,10 +18,15 @@
 @media (min-width:1000px){.menu-ac{display:none}.menu{display:flex;gap:var(--b4)}}
 
 /* Alt bölüm */
-.alt{background:var(--ana);color:#fff;padding-block:var(--b5) var(--b4)}
+.alt{position:relative;overflow:hidden;background:var(--gece);color:#fff;padding-block:var(--b5) var(--b4)}
 .alt .dugme{background:#fff;color:var(--ana);border-color:#fff;margin-top:var(--b3)}
 .alt .dugme:hover{background:transparent;color:#fff}
 .alt-satir{display:flex;flex-wrap:wrap;gap:0 var(--b3);margin-top:var(--b5);font:var(--kucuk)}
 .alt-satir>*{min-height:44px;display:flex;align-items:center}
 .alt-satir span{margin-right:auto}
 .alt .dugme:focus-visible{outline-color:#fff}
+
+/* Sokak: pencereleri yanan evler */
+.alt .sokak{display:block;width:100%;min-width:900px;height:auto;margin-bottom:calc(-1*var(--b4))}
+.sokak .p{fill:#2A3B56;transition:fill .5s}
+.sokak .p.on{fill:var(--lamba)}

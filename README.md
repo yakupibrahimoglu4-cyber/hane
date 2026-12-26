@@ -4,7 +4,7 @@ Akıllı ev ürünleri satan ve eve özel sistem tasarlayan kurgusal bir marka i
 
 Ana fikir: ev, günün saatine göre değişir. Sayfa ziyaretçinin saatine uygun modda açılır; Sabah, Akşam ve Gece düğmeleri ışığı, perdeyi, ısıyı ve kapıyı birlikte değiştirir.
 
-**Canlı site:** yayınlandığında eklenecek
+**Canlı site:** https://hane-tau.vercel.app
 
 ## Kurulum
 

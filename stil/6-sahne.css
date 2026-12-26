@@ -1,0 +1,17 @@
+/* Sahne modları */
+[data-mod]{--gok:var(--gunduz);--yazi:var(--ana);--zemin:color-mix(in srgb,var(--vurgu) 75%,#fff);--agac:var(--vurgu);--duvar:#fff;--mob:color-mix(in srgb,var(--ana) 55%,#fff);
+  --oda:color-mix(in srgb,var(--gunduz) 35%,#fff);--cam:color-mix(in srgb,var(--vurgu) 45%,#fff);--sonuk:color-mix(in srgb,var(--ana) 25%,#fff);--kumas:var(--perde);
+  --yatak:var(--oda);--calisma:var(--oda);--salon:var(--oda);--mutfak:var(--oda);--giris:var(--oda);
+  --l1:var(--sonuk);--l2:var(--sonuk);--l3:var(--sonuk);--l4:var(--sonuk);--l5:var(--sonuk);--p:.12;--gok-y:0px;--gok-renk:#fff;
+}
+.sahne,.sahne-ust{background:var(--gok);color:var(--yazi);transition:background .7s,color .4s}
+.sahne{overflow:hidden}
+[data-mod=aksam]{--gok:var(--aksam);--yazi:#fff;--zemin:color-mix(in srgb,var(--aksam) 60%,var(--gece));--agac:color-mix(in srgb,var(--aksam) 72%,var(--gece));--mob:color-mix(in srgb,var(--ana) 82%,#fff);
+  --isik:#FFE59E;--cam:var(--aksam);--sonuk:color-mix(in srgb,var(--aksam) 40%,#fff);
+  --yatak:color-mix(in srgb,var(--aksam) 60%,#fff);--calisma:var(--isik);--salon:var(--isik);--mutfak:var(--isik);--giris:#F3D28A;
+  --l2:var(--lamba);--l3:var(--lamba);--l4:var(--lamba);--l5:var(--lamba);--p:1;--gok-y:150px;--gok-renk:var(--perde)}
+[data-mod=gece]{--gok:var(--gece);--yazi:#fff;--zemin:color-mix(in srgb,var(--gece) 65%,#000);--agac:color-mix(in srgb,var(--gece) 86%,#fff);--duvar:color-mix(in srgb,var(--gece) 52%,#fff);--mob:color-mix(in srgb,var(--gece) 90%,#fff);
+  --oda:color-mix(in srgb,var(--gece) 78%,#fff);--cam:var(--gece);--sonuk:color-mix(in srgb,var(--gece) 58%,#fff);--kumas:color-mix(in srgb,var(--gece) 62%,#fff);
+  --giris:#E8BE5A;--l5:var(--lamba);--p:1;--gok-renk:#fff}
+.ev *{transition:fill .7s,transform .7s cubic-bezier(.3,.8,.3,1)}
+.perde{transform-box:fill-box;transform-origin:top;transform:scaleY(var(--p))}

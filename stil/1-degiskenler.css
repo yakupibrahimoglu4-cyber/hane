@@ -1,0 +1,24 @@
+/* Yazı tipleri: Mona Sans, SIL Open Font License */
+@font-face{font-family:"Mona Sans";src:url(/font/MonaSans-Regular.woff2) format("woff2");font-weight:400;font-stretch:100%;font-display:swap}
+@font-face{font-family:"Mona Sans";src:url(/font/MonaSans-Medium.woff2) format("woff2");font-weight:500;font-stretch:100%;font-display:swap}
+@font-face{font-family:"Mona Sans";src:url(/font/MonaSans-SemiBold.woff2) format("woff2");font-weight:600;font-stretch:100%;font-display:swap}
+@font-face{font-family:"Mona Sans";src:url(/font/MonaSansWide-SemiBold.woff2) format("woff2");font-weight:600;font-stretch:112%;font-display:swap}
+@font-face{font-family:"Mona Sans";src:url(/font/MonaSansExpanded-Bold.woff2) format("woff2");font-weight:700;font-stretch:125%;font-display:swap}
+/* Stil rehberi: tüm değerler burada */
+:root{
+  --ana:#10286B; --aksam:#2450D8; --gece:#0A1740; --gunduz:#DCE8FF; --vurgu:#6E93F5;
+  --perde:#FF7F6B; --lamba:#FFC83D; --beyaz:#FFFFFF; --duman:#F2F5FD; --soluk:#DEE6F8; --acik:#C3D2FA; --gri:#4B587D; --hata:#C0281A; --pasif:#66718F;
+  --b1:8px; --b2:16px; --b3:24px; --b4:40px; --b5:64px; --b6:112px;
+  --kose:6px; --kenar:20px;
+  --h1:600 2.375rem/2.625rem "Mona Sans",sans-serif;
+  --h2:600 1.875rem/2.125rem "Mona Sans",sans-serif;
+  --h3:600 1.25rem/1.625rem "Mona Sans",sans-serif;
+  --govde:400 1.0625rem/1.75rem "Mona Sans",sans-serif;
+  --kucuk:400 .9375rem/1.375rem "Mona Sans",sans-serif;
+}
+@media (min-width:1000px){:root{
+  --h1:600 4rem/4.25rem "Mona Sans",sans-serif;
+  --h2:600 2.75rem/3.125rem "Mona Sans",sans-serif;
+  --h3:600 1.375rem/1.75rem "Mona Sans",sans-serif;
+}}
+@media (min-width:1000px){:root{--kenar:40px}}

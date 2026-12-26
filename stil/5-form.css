@@ -1,0 +1,28 @@
+/* Form elemanları */
+form{display:grid;gap:var(--b3);background:#fff;padding:var(--b3) var(--kenar);border-radius:var(--kose)}
+form label,form legend{font-weight:600;padding:0}
+form fieldset{border:0;margin:0;padding:0;min-width:0}
+form fieldset label{font-weight:400}
+.alan{display:block;width:100%;height:52px;margin-top:8px;padding:0 var(--b2);border:2px solid var(--gri);border-radius:var(--kose);font:inherit;font-weight:400;color:var(--ana);background:#fff}
+textarea.alan{height:128px;padding:12px var(--b2);resize:vertical}
+.alan:focus-visible{outline:3px solid var(--aksam);outline-offset:0;border-color:var(--aksam)}
+.alan[aria-invalid=true]{border-color:var(--hata)}
+.hata{color:var(--hata);font:var(--kucuk);margin-top:6px}.hata:empty{display:none}
+.ipucu{font:var(--kucuk);color:var(--gri)}
+.tamam{background:var(--ana);color:#fff;padding:var(--b3);border-radius:var(--kose)}
+.tamam[hidden]{display:none}
+.secenek{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--b3)}
+.alan::placeholder{color:var(--gri);opacity:1}
+select.alan{appearance:none;padding-right:48px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' fill='none' stroke='%2310286B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 2l6 6 6-6'/%3E%3C/svg%3E") right 16px center no-repeat}
+.dosya{position:relative;display:flex;align-items:center;overflow:hidden}
+.dosya input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.dosya:has(:focus-visible){outline:3px solid var(--aksam);border-color:var(--aksam)}
+.sec{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.sec input{appearance:none;width:24px;height:24px;flex:none;margin:0;border:2px solid var(--gri);border-radius:4px;background:#fff;cursor:pointer}
+.sec input[type=radio]{border-radius:50%}
+.sec input:checked{border-color:var(--ana);background:radial-gradient(circle,var(--ana) 6px,#fff 6.5px)}
+.sec input[type=checkbox]:checked{background:linear-gradient(var(--ana) 0 0) center/12px 12px no-repeat #fff}
+.sec input:focus-visible{outline-color:var(--aksam)}
+input[type=range]{--v:50%;appearance:none;display:block;width:100%;height:44px;margin:0;background:linear-gradient(90deg,var(--ana) var(--v),#fff var(--v)) center/100% 6px no-repeat;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:24px;height:24px;border-radius:50%;background:var(--ana)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:var(--ana)}

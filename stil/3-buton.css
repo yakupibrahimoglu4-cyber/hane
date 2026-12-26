@@ -1,0 +1,13 @@
+/* Buton: normal, hover, focus, pasif */
+.dugme{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:2px solid var(--ana);border-radius:var(--kose);background:var(--ana);color:var(--beyaz);font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+.dugme:hover{background:var(--aksam);border-color:var(--aksam)}
+.dugme.ikincil{background:transparent;color:var(--ana)}
+.dugme.ikincil:hover{background:var(--ana);color:var(--beyaz)}
+.dugme:disabled{background:var(--soluk);border-color:var(--soluk);color:var(--pasif);cursor:not-allowed}
+.dugme.ikincil:disabled{background:transparent;border-color:var(--acik)}
+.dugme:focus-visible{outline-color:var(--aksam)}
+/* Buton, koyu zeminde */
+.sahne .dugme{background:var(--yazi);border-color:var(--yazi);color:var(--gok)}
+.sahne .dugme:hover,.sahne .dugme.ikincil{background:transparent;color:var(--yazi)}
+.sahne .dugme.ikincil:hover{background:var(--yazi);color:var(--gok)}
+.sahne .dugme:focus-visible{outline-color:var(--yazi)}

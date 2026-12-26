@@ -1,0 +1,27 @@
+/* Üst menü */
+.ust{display:flex;align-items:center;min-height:72px;gap:var(--b3);position:relative}
+.logo{font-weight:700;font-size:1.625rem;font-stretch:125%;letter-spacing:-.03em;text-decoration:none;min-height:44px;display:flex;align-items:center;margin-right:auto}
+.menu-ac{display:inline-flex;align-items:center;gap:10px;background:none;border:2px solid;border-radius:var(--kose);min-height:44px;padding:0 14px;font-weight:600}
+.menu{display:none}
+.menu a{display:flex;align-items:center;min-height:48px;text-decoration:none;font-weight:500}
+.menu a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+@media (max-width:999px){
+  .menu.acik{display:flex;flex-direction:column;position:fixed;inset:0;z-index:20;background:var(--ana);color:#fff;padding:112px var(--kenar) var(--b4);overflow:auto}
+  .menu.acik a{font:var(--h2);font-stretch:112%;letter-spacing:-.02em;min-height:64px}
+  .logo,.menu-ac{position:relative;z-index:21}
+  .ust:has(.acik){color:#fff}
+  body:has(.menu.acik){overflow:hidden}
+}
+.menu [aria-current]{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:3px}
+.menu-ac::before{content:"";width:20px;height:14px;background:linear-gradient(currentColor 0 0) 0 0/100% 2px no-repeat,linear-gradient(currentColor 0 0) 0 50%/100% 2px no-repeat,linear-gradient(currentColor 0 0) 0 100%/100% 2px no-repeat}
+.menu-ac[aria-expanded=true]::before{width:16px;height:16px;background:linear-gradient(45deg,transparent 46%,currentColor 46% 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,currentColor 46% 54%,transparent 54%)}
+@media (min-width:1000px){.menu-ac{display:none}.menu{display:flex;gap:var(--b4)}}
+
+/* Alt bölüm */
+.alt{background:var(--ana);color:#fff;padding-block:var(--b5) var(--b4)}
+.alt .dugme{background:#fff;color:var(--ana);border-color:#fff;margin-top:var(--b3)}
+.alt .dugme:hover{background:transparent;color:#fff}
+.alt-satir{display:flex;flex-wrap:wrap;gap:0 var(--b3);margin-top:var(--b5);font:var(--kucuk)}
+.alt-satir>*{min-height:44px;display:flex;align-items:center}
+.alt-satir span{margin-right:auto}
+.alt .dugme:focus-visible{outline-color:#fff}

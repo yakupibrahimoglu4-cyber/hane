@@ -38,13 +38,19 @@ function ciz() {
 }
 
 /* Görselleri gerektiği anda yükleme */
-const yukle = i => new Promise(r => { if (i.src) return r(); i.onload = i.onerror = r; i.src = i.dataset.src; });
+// Bağlantı koparsa bir kez daha dener; yine olmazsa kırık resim simgesi göstermez
+const yukle = (i, tekrar = true) => new Promise(r => {
+  if (i.src) return r();
+  i.onload = r;
+  i.onerror = () => { i.removeAttribute('src'); tekrar ? setTimeout(() => yukle(i, false).then(r), 800) : r(); };
+  i.src = i.dataset.src;
+});
 const hazir = {};
 function getir(o) { // önce o anki saat, sonra odanın kalan katmanları
   return hazir[o] ??= (async () => {
     const h = $$('img', oda(o)), m = document.body.dataset.mod;
-    await Promise.all(h.filter(i => i.dataset.m === m || i.dataset.k === 'tavan').map(yukle));
-    h.forEach(yukle);
+    await Promise.all(h.filter(i => i.dataset.m === m || i.dataset.k === 'tavan').map(i => yukle(i)));
+    h.forEach(i => yukle(i));
   })();
 }
 
@@ -142,7 +148,7 @@ $('.pano').addEventListener('input', e => { if (e.target.matches('.parlak')) { d
 new ResizeObserver(() => ev.style.setProperty('--o', ev.clientWidth / 1280)).observe(ev);
 
 // Görünen saatin dışındaki ev görselleri sayfa açıldıktan sonra yüklenir
-const kalan = () => $$('.dunya img').forEach(yukle);
+const kalan = () => $$('.dunya img').forEach(i => yukle(i));
 document.readyState === 'complete' ? kalan() : addEventListener('load', kalan);
 
 const ilk = document.body.dataset.mod;

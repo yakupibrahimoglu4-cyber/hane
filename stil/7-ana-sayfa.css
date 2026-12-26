@@ -10,6 +10,7 @@ section{padding-block:var(--b5)}
 .parca img{width:94%;height:auto;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .parca:hover img{transform:translateY(-8px) scale(1.05) rotate(-1.5deg)}
 .parca .yazi{padding:0 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.parca h3 a{display:inline-block;padding-block:9px;margin-block:-9px}
 .parca p{font:var(--kucuk);color:var(--gri)}
 .alis{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;flex-wrap:wrap}
 .fiyat{font:600 1.375rem/1.2 "Mona Sans",sans-serif;font-stretch:112%;white-space:nowrap}

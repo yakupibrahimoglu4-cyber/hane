@@ -124,7 +124,7 @@
 .anahtar:checked{background:var(--ana)}
 .anahtar:checked::before{transform:translateX(22px)}
 .anahtar[data-k=tavan]:checked::before,.anahtar[data-k=ikinci]:checked::before{background:var(--lamba)}
-.parlak{appearance:none;--v:100%;width:clamp(96px,28vw,140px);height:44px;margin:0;background:none;cursor:pointer;transition:opacity .2s}
+input.parlak{appearance:none;--v:100%;width:clamp(96px,28vw,140px);height:44px;margin:0;background:none;cursor:pointer;transition:opacity .2s}
 .parlak::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--lamba) var(--v),var(--soluk) var(--v))}
 .parlak::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--lamba) var(--v),var(--soluk) var(--v))}
 .parlak::-webkit-slider-thumb{appearance:none;width:22px;height:22px;margin-top:-8px;border-radius:50%;background:var(--ana);border:3px solid #fff;box-shadow:0 0 0 1px var(--ana)}

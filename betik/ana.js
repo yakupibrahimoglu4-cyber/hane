@@ -33,7 +33,7 @@ new IntersectionObserver((e, o) => {
   o.disconnect(); $$('img', gun).forEach(i => { i.src = i.dataset.src; });
 }, { rootMargin: '800px' }).observe(gun);
 function ilerle() {
-  const r = gun.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+  const r = gun.getBoundingClientRect(), p = hareketAz ? .2 : Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
   const saat = p < .42 ? 7 + p / .42 * 10 : p < .76 ? 17 + (p - .42) / .34 * 4.5 : 21.5 + (p - .76) / .24 * 2;
   const dk = Math.round(saat * 12) * 5, i = p < .42 ? 0 : p < .76 ? 1 : 2;
   $('#saat').textContent = `${String(dk / 60 | 0).padStart(2, '0')}.${String(dk % 60).padStart(2, '0')}`;

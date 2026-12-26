@@ -2,7 +2,7 @@
 
 Akıllı ev ürünleri satan ve eve özel sistem tasarlayan kurgusal bir marka için Türkçe ve İngilizce tanıtım sitesi. Web Tasarımının Temelleri dersinin final projesidir; Hane gerçek bir şirket değildir.
 
-Ana fikir: ev, günün saatine göre değişir. Sayfa ziyaretçinin saatine uygun modda açılır; Sabah, Akşam ve Gece düğmeleri ışığı, perdeyi, ısıyı ve kapıyı birlikte değiştirir.
+Ana fikir: ev, günün saatine göre değişir. Sayfa ziyaretçinin saatine uygun modda açılır; Sabah, Akşam ve Gece düğmeleri bütün evi birlikte değiştirir. Ziyaretçi bir oda seçip içine girebilir; ışığı, perdeyi, televizyonu, musluğu, kapıyı ve ısıyı eşyanın üstüne basarak ya da panelden kontrol eder.
 
 **Canlı site:** https://hane-tau.vercel.app
 
@@ -25,11 +25,12 @@ HTML, CSS ve JavaScript. Hazır tema veya çerçeve yoktur; sayfaları Node.js i
 | Yer | İçinde |
 |---|---|
 | `stil/1-degiskenler.css` | Renk, yazı, boşluk ve köşe değerleri |
-| `stil/` | Buton, menü, form ve sayfa stilleri |
-| `bilesenler/` | Header, footer, buton, kart ve çizimler |
+| `stil/` | Buton, menü, form, ev ve sayfa stilleri |
+| `veri.mjs` | Ürün fiyatları, setler ve odalardaki cihazlar |
+| `bilesenler/` | Header, footer, buton, kart, 3D ev ve çizimler |
 | `sayfalar/` | Ana sayfa, ürün, iletişim ve 404 |
 | `icerik/` | Türkçe ve İngilizce metinler; eksik çeviri varsa kurulum durur |
-| `betik/` | Menü, mod, perde ve form davranışları |
+| `betik/` | Menü, ev, ürün seçimi, perde ve form davranışları |
 | `acik/` | Fontlar ve görseller |
 
 Belirli bir modu açmak için adrese `?mod=sabah`, `?mod=aksam` veya `?mod=gece` eklenir.
@@ -37,5 +38,6 @@ Belirli bir modu açmak için adrese `?mod=sabah`, `?mod=aksam` veya `?mod=gece`
 ## Kaynaklar
 
 - Yazı tipi: Mona Sans, SIL Open Font License (`acik/font/OFL.txt`)
-- Çizimler SVG olarak bu proje için hazırlandı; ev planı WebP'ye çevrildi
-- Kod ve metinlerin hazırlanmasında Claude Code kullanıldı
+- 3D ev, odalar ve ürün görselleri bu proje için modellendi: sahne kodla (GLSL) yazıldı, ışığı hesaplanarak görsele çevrildi. Hazır model, stok fotoğraf veya yapay zekâ görsel üreticisi kullanılmadı
+- Işıklar ayrı katmanlardır; tarayıcı yanan lambaların katmanlarını toplayarak gösterir
+- Kodun, 3D sahnenin ve metinlerin hazırlanmasında Claude Code kullanıldı

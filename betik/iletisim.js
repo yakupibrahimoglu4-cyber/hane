@@ -15,6 +15,10 @@ function denetle(k) {
 for (const k in kural) $('#' + k).addEventListener('input', () => {
   if ($('#' + k).getAttribute('aria-invalid') === 'true') denetle(k);
 });
+// Ana sayfada seçilen parçalar nota yazılır
+const secilen = (new URLSearchParams(location.search).get('parca') || '').split(',').map(k => metin.urunler[k]).filter(Boolean);
+if (secilen.length) $('#not').value = metin.istek + secilen.join(', ') + '.';
+
 const dosya = $('#plan'), dosyaAdi = () => { $('#dosya-adi').textContent = dosya.files[0]?.name || metin.dosyaSec; };
 dosya.addEventListener('change', dosyaAdi);
 

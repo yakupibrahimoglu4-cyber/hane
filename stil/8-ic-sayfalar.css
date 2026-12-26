@@ -2,10 +2,14 @@
 .bant{background:var(--gunduz)}
 .ic-giris{display:grid;gap:var(--b3);padding-block:var(--b3) var(--b5)}
 .ic-giris p{margin-top:var(--b2);max-width:52ch}
-.pencere{display:block;width:100%;height:auto}
-.kanat{transform-box:fill-box}
-.kanat.sol{transform-origin:left;transform:scaleX(var(--kapali))}
-.kanat.sag{transform-origin:right;transform:scaleX(var(--kapali))}
+/* Gerçek salon görseli: altta açık perde, üstte kapalı perdenin iki kanadı (--v: 0 kapalı, 1 açık) */
+.perde-oda{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:var(--kose)}
+.perde-oda .kare{position:absolute;height:100%;aspect-ratio:16/9;left:-28%}
+.perde-oda img{position:absolute;inset:0;width:100%;height:100%}
+.kapali-oda{opacity:calc(1 - var(--v));clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,44.7% 21%,79.9% 16%,78.8% 64.5%,44.7% 58%,44.7% 21%)}
+.kanat{--g:calc((1 - var(--v)*.8)*17.6%);opacity:calc((1 - var(--v))*8)}
+.kanat.sol{clip-path:polygon(44.7% 21%,calc(44.7% + var(--g)) 18.6%,calc(44.7% + var(--g)) 62%,44.7% 58%)}
+.kanat.sag{clip-path:polygon(calc(79.9% - var(--g)) 18.6%,79.9% 16%,78.8% 64.5%,calc(79.9% - var(--g)) 62%)}
 .ayar{display:flex;justify-content:space-between;font-weight:600}
 .ray{border:0;margin:var(--b3) 0 0;padding:0;min-width:0}
 .ray legend{padding:0;font-weight:600;margin-bottom:4px}
@@ -48,3 +52,9 @@ main:focus{outline:none}
 main:has(.iletisim)+.alt .alt-satir{margin-top:0}
 /* 404 */
 main:has(#isik)+.alt .alt-satir{margin-top:0}
+.yok-duzen{display:grid;gap:var(--b3);padding-block:var(--b3) var(--b5)}
+.yok-duzen .isik.on{opacity:.9}
+@media (min-width:1000px){.yok-duzen{grid-template-columns:5fr 7fr;align-items:center}}
+.takma-foto{width:220px;height:auto;display:block;background:var(--gunduz);border-radius:var(--kose);margin-top:var(--b3)}
+.kapi-foto{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;border-radius:var(--kose);margin-top:var(--b4)}
+.ic-giris p.fiyat{margin-top:var(--b2);font-size:2rem}

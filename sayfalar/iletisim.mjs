@@ -12,6 +12,7 @@ export default function (m, dil) {
       <div><dt>${s.showroom}</dt><dd>${s.adres}</dd></div>
       <div><dt>${s.saat}</dt><dd>${s.saatler}</dd></div>
     </dl>
+    <img class="kapi-foto" src="/gorsel/oda/giris1_sabah.webp" width="1280" height="720" alt="${s.fotoAlt}" loading="lazy">
   </div>
   <form novalidate>
     <div class="tamam" role="status" tabindex="-1" hidden></div>
@@ -30,7 +31,7 @@ export default function (m, dil) {
   </form>
 </div></div>`;
   return {
-    icerik, betik: 'iletisim', metin: { hata: s.hata, tamam: s.tamam, dosyaSec: s.dosyaSec },
+    icerik, betik: 'iletisim', metin: { hata: s.hata, tamam: s.tamam, dosyaSec: s.dosyaSec, istek: s.istek, urunler: Object.fromEntries(Object.entries(m.ana.raf.urunler).map(([k, u]) => [k, u.ad])) },
     jsonld: [{ '@type': 'ContactPage', name: s.h1, description: s.description, url: SITE + yol('iletisim', dil), inLanguage: dil }],
   };
 }

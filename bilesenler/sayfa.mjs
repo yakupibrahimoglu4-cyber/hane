@@ -29,7 +29,7 @@ ${jsonld.map(v => `<script type="application/ld+json">${json({ '@context': 'http
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${s.title}</title>
 <meta name="description" content="${s.description}">
-<meta name="theme-color" content="#10286B">
+<meta name="theme-color" content="#16243C">
 ${seo}
 <link rel="icon" href="/ikon.svg" type="image/svg+xml">
 <link rel="preload" href="/font/MonaSansWide-SemiBold.woff2" as="font" type="font/woff2" crossorigin>

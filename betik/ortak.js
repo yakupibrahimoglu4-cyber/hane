@@ -1,6 +1,7 @@
 // Bütün sayfalarda çalışır: mobil menü ve dil bağlantısı
 export const $ = (s, k = document) => k.querySelector(s);
 export const $$ = (s, k = document) => [...k.querySelectorAll(s)];
+export const hareketAz = matchMedia('(prefers-reduced-motion:reduce)').matches;
 export const metin = JSON.parse($('#metin').textContent);
 
 const dugme = $('.menu-ac'), liste = $('#menu');
@@ -24,3 +25,11 @@ $('.dil').addEventListener('click', e => {
   adres.hash = location.hash;
   e.currentTarget.href = adres;
 });
+
+// Alttaki sokağın pencereleri görününce sırayla yanar
+const pencereler = $$('.sokak .p');
+new IntersectionObserver((e, o) => {
+  if (!e[0].isIntersecting) return;
+  o.disconnect();
+  pencereler.forEach((p, i) => { if ((i * 7) % 5 < 3) setTimeout(() => p.classList.add('on'), hareketAz ? 0 : ((i * 37) % pencereler.length) * 22); });
+}, { threshold: .2 }).observe($('.sokak'));
